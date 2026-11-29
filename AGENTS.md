@@ -4,9 +4,10 @@ Machine-readable rules for AI agents working in this repository.
 
 ## Build & Test
 
-If the component is scaffolded (docs only), implement build/test commands
-with the first real sources and record them here and in `COMPONENT.toml`.
-Otherwise use the documented commands for this component's language.
+```sh
+bash -n SigmaOS-zen/sigmaos-zen
+./SigmaOS-zen/sigmaos-zen --help
+```
 
 ## Rules
 
