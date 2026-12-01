@@ -16,5 +16,5 @@ Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [[SigmaOS-omarchy-menu]] - Application launcher
+- [[SigmaOS-menu]] - Application launcher
 - [[SigmaOS-ISO]] - The shipping Arch-based distribution image
