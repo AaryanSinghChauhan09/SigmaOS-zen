@@ -1,6 +1,6 @@
 ---
 name: sigmaos-zen-maintenance
-description: Maintain SigmaOS-zen (sigmaos): Zen Browser launcher.
+description: "Maintain SigmaOS-zen (sigmaos): Zen Browser launcher."
 ---
 
 # SigmaOS-zen Maintenance & Parity Skill
