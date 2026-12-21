@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** shell tool(s): `sigmaos-zen`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: fix build/test gates in wiki staging and agent rules (2026-12-21)
+- **Working tree:** clean
 
 ## Connection status
 
