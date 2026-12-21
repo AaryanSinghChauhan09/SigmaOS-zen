@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `zen_launcher`
 
+## CLI
+
+```
+sigmaos-zen — SigmaOS Zen Browser launcher
+
+Usage: sigmaos-zen [app-args...]
+
+Candidates (first available wins): zen-browser:zen
+Set SIGMAOS_ZEN_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
