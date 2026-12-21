@@ -26,6 +26,18 @@ desktop integration
 
 bash -n clean; --help verified
 
+## Quick start
+
+```sh
+./sigmaos-zen --help
+```
+
+## What's next
+
+- Declared next milestone: desktop integration
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## Build & Test
 
 ```sh
