@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  zen_launcher
+- Provides:  `zen_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
