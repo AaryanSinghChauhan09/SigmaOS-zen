@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-zen`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: sync STATUS.md provides from component contract (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 
